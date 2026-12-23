@@ -8,7 +8,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/31
  *
  * 创建一个配置类来读取application.properties的配置

@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 import javax.annotation.Resource;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/14
  */
 @RestController

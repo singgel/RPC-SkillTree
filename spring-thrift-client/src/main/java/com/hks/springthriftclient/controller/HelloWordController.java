@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseBody;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/14
  */
 @Controller

@@ -17,7 +17,7 @@ import java.lang.instrument.IllegalClassFormatException;
 import java.lang.reflect.Constructor;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/13
  *
  * 服务端注册服务工厂

@@ -1,7 +1,7 @@
 package com.hks.springzookeeperweb.consumer;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/31
  */
 public interface ServiceHelp {

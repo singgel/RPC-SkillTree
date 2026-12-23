@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
 import java.util.concurrent.CountDownLatch;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/31
  * <p>
  * 创建一个ServiceRegistry的实现类。实现注册接口

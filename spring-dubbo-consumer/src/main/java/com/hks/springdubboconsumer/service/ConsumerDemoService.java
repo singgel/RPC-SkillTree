@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 import java.lang.annotation.Target;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/14
  *
  * 描述: 消费远程方法

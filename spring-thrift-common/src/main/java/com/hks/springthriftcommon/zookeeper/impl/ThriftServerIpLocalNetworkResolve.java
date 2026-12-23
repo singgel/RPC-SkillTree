@@ -11,7 +11,7 @@ import java.net.SocketException;
 import java.util.Enumeration;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/13
  *
  * 基于网卡获取IP地址

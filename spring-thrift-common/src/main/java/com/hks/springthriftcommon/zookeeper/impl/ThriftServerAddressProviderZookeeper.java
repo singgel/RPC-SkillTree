@@ -17,7 +17,7 @@ import java.util.*;
 import java.util.concurrent.CountDownLatch;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/13
  *
  * 使用zookeeper作为"config"中心,使用apache-curator方法库来简化zookeeper开发

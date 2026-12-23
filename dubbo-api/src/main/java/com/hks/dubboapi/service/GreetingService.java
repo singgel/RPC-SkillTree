@@ -1,7 +1,7 @@
 package com.hks.dubboapi.service;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/13
  */
 public interface GreetingService {

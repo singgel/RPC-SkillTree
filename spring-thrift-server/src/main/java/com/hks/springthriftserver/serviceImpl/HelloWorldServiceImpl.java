@@ -5,7 +5,7 @@ import org.apache.thrift.TException;
 import org.springframework.stereotype.Service;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/14
  */
 @Service

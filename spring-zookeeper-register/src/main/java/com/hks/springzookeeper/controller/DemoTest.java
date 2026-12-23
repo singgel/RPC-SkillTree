@@ -5,7 +5,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestMethod;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/31
  */
 @Controller

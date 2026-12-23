@@ -1,7 +1,7 @@
 package com.hks.springdubboapi.service;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/14
  */
 public interface HelloWorldService {

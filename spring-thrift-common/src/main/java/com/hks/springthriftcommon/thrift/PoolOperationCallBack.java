@@ -3,7 +3,7 @@ package com.hks.springthriftcommon.thrift;
 import org.apache.thrift.TServiceClient;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/13
  */
 public interface PoolOperationCallBack {

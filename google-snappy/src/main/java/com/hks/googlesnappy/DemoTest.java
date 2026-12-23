@@ -3,7 +3,7 @@ package com.hks.googlesnappy;
 import java.util.Arrays;
 import org.xerial.snappy.Snappy;
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/29
  *
  * Snappy是Google开源的压缩/解压缩库。

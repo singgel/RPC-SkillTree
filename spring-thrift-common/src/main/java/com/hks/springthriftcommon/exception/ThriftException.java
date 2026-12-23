@@ -1,7 +1,7 @@
 package com.hks.springthriftcommon.exception;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/13
  */
 public class ThriftException extends RuntimeException {

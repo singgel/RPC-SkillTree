@@ -18,7 +18,7 @@ import javax.servlet.ServletContextListener;
 import java.util.Map;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/31
  * <p>
  * 由于我们的服务是以javaweb的形式发布的。

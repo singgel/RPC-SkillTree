@@ -1,7 +1,7 @@
 package com.hks.springzookeeper.register;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/31
  *
  * 定义服务注册表接口
